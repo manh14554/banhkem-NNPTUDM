@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Giỏ hàng - Bánh Kem Shop</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="/">
+          <span class="brand-badge"></span>
+          <span>Bánh Kem Shop</span>
+        </a>
+        <div class="nav-links">
+          <span id="navMe" class="pill">...</span>
+          <a class="pill" href="/">Mua thêm</a>
+          <a id="navAdmin" class="pill" style="display:none" href="/admin/index.html">Admin</a>
+          <button id="navAuth" class="btn secondary" type="button">Đăng nhập</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="panel">
+        <h2>Giỏ hàng</h2>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Sản phẩm</th>
+              <th>Giá</th>
+              <th>Số lượng</th>
+              <th>Thành tiền</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+        <div class="row" style="margin-top:14px;">
+          <div class="pill">Tạm tính: <strong id="subtotal">0</strong></div>
+          <a class="btn" href="/checkout.html">Thanh toán</a>
+        </div>
+      </div>
+    </main>
+
+    <div id="toast" class="toast"></div>
+    <script type="module" src="/js/cart.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bánh Kem Shop</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="/">
+          <span class="brand-badge"></span>
+          <span>Bánh Kem Shop</span>
+        </a>
+        <div class="nav-links">
+          <span id="navMe" class="pill">...</span>
+          <a class="pill" href="/cart.html">Giỏ hàng: <strong id="cartCount">0</strong></a>
+          <a id="navAdmin" class="pill" style="display:none" href="/admin/index.html">Admin</a>
+          <button id="navAuth" class="btn secondary" type="button">Đăng nhập</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Bánh ngon mỗi ngày</h1>
+        <p>Chọn bánh, thêm vào giỏ, đặt hàng. Tất cả qua API + MongoDB.</p>
+      </section>
+
+      <section class="controls">
+        <div class="field">
+          <input id="search" placeholder="Tìm bánh (ví dụ: dâu, chocolate...)" />
+        </div>
+        <div class="field">
+          <select id="category">
+            <option value="">Tất cả danh mục</option>
+          </select>
+        </div>
+        <button id="searchBtn" class="btn" type="button">Tìm kiếm</button>
+      </section>
+
+      <section id="grid" class="grid"></section>
+    </main>
+
+    <div id="toast" class="toast"></div>
+    <script type="module" src="/js/home.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Thanh toán - Bánh Kem Shop</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="/">
+          <span class="brand-badge"></span>
+          <span>Bánh Kem Shop</span>
+        </a>
+        <div class="nav-links">
+          <span id="navMe" class="pill">...</span>
+          <a class="pill" href="/cart.html">Quay lại giỏ</a>
+          <a id="navAdmin" class="pill" style="display:none" href="/admin/index.html">Admin</a>
+          <button id="navAuth" class="btn secondary" type="button">Đăng nhập</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="two-col">
+        <div class="panel">
+          <h2>Thông tin giao hàng</h2>
+          <form>
+            <label>
+              Họ tên
+              <input name="name" required />
+            </label>
+            <label>
+              Số điện thoại
+              <input name="phone" required />
+            </label>
+            <label>
+              Địa chỉ (line 1)
+              <input name="line1" required />
+            </label>
+            <label>
+              Thành phố
+              <select id="citySelect"></select>
+              <input id="city" name="city" type="hidden" />
+            </label>
+            <label>
+              Quận/Huyện
+              <select id="districtSelect"></select>
+              <input id="district" name="district" type="hidden" />
+            </label>
+            <label>
+              Phường/Xã
+              <select id="wardSelect"></select>
+              <input id="ward" name="ward" type="hidden" />
+            </label>
+            <label>
+              Ghi chú
+              <textarea name="note" rows="3"></textarea>
+            </label>
+            <button class="btn" type="submit">Đặt hàng</button>
+          </form>
+        </div>
+        <div class="panel">
+          <h2>Tổng tiền</h2>
+          <div class="pill">Tạm tính: <strong id="subtotal">0</strong></div>
+          <p class="muted" style="margin-top:12px;">
+            Demo chưa tích hợp thanh toán online. Admin có thể cập nhật trạng thái đơn hàng.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <div id="toast" class="toast"></div>
+    <script type="module" src="/js/checkout.js"></script>
+  </body>
+</html>
